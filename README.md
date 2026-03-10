@@ -1,6 +1,6 @@
 # Delivery Optimization Algorithm
 
-This repository contains a C program that models and solves a delivery optimization problem. The goal is to maximize the total value of orders that can be loaded onto delivery vehicles with specific weight capacities.
+This C program models and solves a delivery optimization problem. The goal is to maximize the total value of orders that can be loaded onto delivery vehicles with specific weight capacities.
 
 ## Project Description
 
